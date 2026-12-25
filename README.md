@@ -20,7 +20,18 @@ Um projeto simples desenvolvido em Python para praticar lógica de programação
 
 ## 💻 Como executar
 
-1. Clone o repositório:
-
+1. Clone este repositório:
    ```bash
    git clone https://github.com/itsgustavz/task-manager.git
+   ```
+
+2. Entre na pasta do projeto:
+   ```bash
+   cd task-manager
+   ```
+
+3. Execute o programa:
+   ```bash
+   python main.py
+   ```
+   
